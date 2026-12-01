@@ -5332,5 +5332,19 @@
     "FormComments": "Chest feels fluttery.  Ears ringing ",
     "PulsePressureCategory": "Narrowed",
     "Column 1": ""
+  },
+  {
+    "ReadingID": 382,
+    "Date": "2026-11-30 08:26:43 PM",
+    "Sys": 145,
+    "Dia": 97,
+    "BPM": 70,
+    "Workday": "Yes",
+    "ReadingCategory": "Hypertension Stage 2",
+    "PulseCategory": "Normal Pulse",
+    "gPulsePressure": 48,
+    "FormComments": "Hmm - abnormally high and pulse is low. Ears still ringing all day.",
+    "PulsePressureCategory": "Normal",
+    "Column 1": ""
   }
 ]
