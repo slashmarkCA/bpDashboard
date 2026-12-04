@@ -5346,5 +5346,19 @@
     "FormComments": "Hmm - abnormally high and pulse is low. Ears still ringing all day.",
     "PulsePressureCategory": "Normal",
     "Column 1": ""
+  },
+  {
+    "ReadingID": 383,
+    "Date": "2026-12-03 11:16:29 PM",
+    "Sys": 108,
+    "Dia": 70,
+    "BPM": 70,
+    "Workday": "No",
+    "ReadingCategory": "Normal",
+    "PulseCategory": "Normal Pulse",
+    "gPulsePressure": 38,
+    "FormComments": "",
+    "PulsePressureCategory": "Narrowed",
+    "Column 1": ""
   }
 ]
