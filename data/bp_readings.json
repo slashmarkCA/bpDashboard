@@ -5402,5 +5402,19 @@
     "FormComments": "reading 2 of 2 - after standing for 2 mins, arm at chest height.",
     "PulsePressureCategory": "Narrowed",
     "Column 1": ""
+  },
+  {
+    "ReadingID": 387,
+    "Date": "2026-12-14 10:08:22 PM",
+    "Sys": 108,
+    "Dia": 70,
+    "BPM": 67,
+    "Workday": "No",
+    "ReadingCategory": "Normal",
+    "PulseCategory": "Normal Pulse",
+    "gPulsePressure": 38,
+    "FormComments": "Ring-a-ding-ding, flutter-utter-butter.",
+    "PulsePressureCategory": "Narrowed",
+    "Column 1": ""
   }
 ]
