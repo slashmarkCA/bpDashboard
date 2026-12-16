@@ -5416,5 +5416,19 @@
     "FormComments": "Ring-a-ding-ding, flutter-utter-butter.",
     "PulsePressureCategory": "Narrowed",
     "Column 1": ""
+  },
+  {
+    "ReadingID": 388,
+    "Date": "2026-12-15 11:57:17 PM",
+    "Sys": 97,
+    "Dia": 67,
+    "BPM": 84,
+    "Workday": "No",
+    "ReadingCategory": "Normal",
+    "PulseCategory": "Normal Pulse",
+    "gPulsePressure": 30,
+    "FormComments": "",
+    "PulsePressureCategory": "Narrowed",
+    "Column 1": ""
   }
 ]
