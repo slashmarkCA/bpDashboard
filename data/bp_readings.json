@@ -5430,5 +5430,19 @@
     "FormComments": "",
     "PulsePressureCategory": "Narrowed",
     "Column 1": ""
+  },
+  {
+    "ReadingID": 389,
+    "Date": "2026-12-19 10:33:52 PM",
+    "Sys": 104,
+    "Dia": 68,
+    "BPM": 75,
+    "Workday": "No",
+    "ReadingCategory": "Normal",
+    "PulseCategory": "Normal Pulse",
+    "gPulsePressure": 36,
+    "FormComments": "",
+    "PulsePressureCategory": "Narrowed",
+    "Column 1": ""
   }
 ]
